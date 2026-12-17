@@ -1,0 +1,66 @@
+{
+  "format": "openchroma.effect",
+  "version": 1,
+  "id": "neon-rain",
+  "name": "Neon rain",
+  "author": "OpenChroma",
+  "description": "Cyan and magenta drifting under falling drops, with rings from every key.",
+  "license": "CC0-1.0",
+  "tags": [
+    "neon",
+    "typing",
+    "rain"
+  ],
+  "revision": 1,
+  "defaults": {
+    "color": [
+      0,
+      230,
+      255
+    ],
+    "accent": [
+      255,
+      0,
+      170
+    ],
+    "speed": 1.0
+  },
+  "effect": {
+    "layers": [
+      {
+        "source": {
+          "kind": "wave",
+          "a": "primary",
+          "b": "accent",
+          "scale": 1.5,
+          "period": 8.0
+        }
+      },
+      {
+        "source": {
+          "kind": "ripple",
+          "color": {
+            "rgb": [
+              255,
+              255,
+              255
+            ]
+          },
+          "background": {
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          "width": 0.03,
+          "speed": 0.7,
+          "life": 1.0,
+          "rain": 1.5
+        },
+        "blend": "screen",
+        "opacity": 0.8
+      }
+    ]
+  }
+}

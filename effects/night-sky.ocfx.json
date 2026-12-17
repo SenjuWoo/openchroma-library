@@ -1,0 +1,73 @@
+{
+  "format": "openchroma.effect",
+  "version": 1,
+  "id": "night-sky",
+  "name": "Night sky",
+  "author": "OpenChroma",
+  "description": "A dark blue sky full of slow twinkling stars.",
+  "license": "CC0-1.0",
+  "tags": [
+    "calm",
+    "stars"
+  ],
+  "revision": 1,
+  "defaults": {
+    "color": [
+      255,
+      240,
+      200
+    ],
+    "accent": [
+      0,
+      8,
+      40
+    ],
+    "speed": 1.0
+  },
+  "effect": {
+    "layers": [
+      {
+        "source": {
+          "kind": "gradient",
+          "stops": [
+            {
+              "at": 0.0,
+              "color": {
+                "rgb": [
+                  0,
+                  4,
+                  24
+                ]
+              }
+            },
+            {
+              "at": 1.0,
+              "color": "accent"
+            }
+          ],
+          "shape": "linear",
+          "angle": 90.0,
+          "wrap": "clamp",
+          "scale": 1.0,
+          "scroll": 0.0
+        }
+      },
+      {
+        "source": {
+          "kind": "sparkle",
+          "color": "primary",
+          "background": {
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          "density": 0.25,
+          "rate": 0.5
+        },
+        "blend": "screen"
+      }
+    ]
+  }
+}

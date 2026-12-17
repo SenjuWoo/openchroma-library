@@ -1,0 +1,53 @@
+{
+  "format": "openchroma.effect",
+  "version": 1,
+  "id": "ice-touch",
+  "name": "Ice touch",
+  "author": "OpenChroma",
+  "description": "Deep blue at rest; every key you press flashes icy white and melts away.",
+  "license": "CC0-1.0",
+  "tags": [
+    "cool",
+    "typing"
+  ],
+  "revision": 1,
+  "defaults": {
+    "color": [
+      200,
+      240,
+      255
+    ],
+    "accent": [
+      0,
+      30,
+      90
+    ],
+    "speed": 1.0
+  },
+  "effect": {
+    "layers": [
+      {
+        "source": {
+          "kind": "solid",
+          "color": "accent"
+        }
+      },
+      {
+        "source": {
+          "kind": "reactive",
+          "color": "primary",
+          "background": {
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          "radius": 0.06,
+          "life": 1.2
+        },
+        "blend": "lighten"
+      }
+    ]
+  }
+}

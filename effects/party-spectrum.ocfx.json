@@ -1,0 +1,43 @@
+{
+  "format": "openchroma.effect",
+  "version": 1,
+  "id": "party-spectrum",
+  "name": "Party spectrum",
+  "author": "OpenChroma",
+  "description": "The rainbow across the desk, pulsing with the beat of whatever is playing.",
+  "license": "CC0-1.0",
+  "tags": [
+    "music",
+    "party",
+    "rainbow"
+  ],
+  "revision": 1,
+  "defaults": {
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "accent": [
+      255,
+      0,
+      0
+    ],
+    "speed": 1.5
+  },
+  "effect": {
+    "layers": [
+      {
+        "source": {
+          "kind": "spectrum",
+          "scale": 1.0,
+          "period": 6.0
+        },
+        "drive": {
+          "input": "beat",
+          "amount": 0.6
+        }
+      }
+    ]
+  }
+}
